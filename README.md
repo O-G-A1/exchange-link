@@ -9,7 +9,7 @@ Submissions are sent through [Resend](https://resend.com) and are not saved by t
 - `EMAIL_FROM`: a sender address on your verified domain
 - `PORT`: optional; defaults to `3000`
 
-Keep `.env` private and never commit it. The referral code is emailed as part of the submission, so only use this form for referral codes that are safe to share with the membership team, not passwords or one-time authentication codes.
+Keep `.env` private and never commit it. The form requests a name and public referral code. The code is masked while entered and emailed to the membership team with the request.
 
 ## Run locally
 

@@ -13,6 +13,7 @@ const publicFiles = {
   "/success": ["success.html", "text/html; charset=utf-8"],
   "/styles.css": ["styles.css", "text/css; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
+  "/gears.svg": ["gears.svg", "image/svg+xml"],
 };
 
 function sendText(response, status, message) {
@@ -86,8 +87,8 @@ async function sendEmail(name, referralCode) {
     body: JSON.stringify({
       from: EMAIL_FROM,
       to: [EMAIL_TO],
-      subject: "New referral form submission",
-      text: `Name: ${name}\nReferral code: ${referralCode}`,
+      subject: "New membership request",
+      text: `Name: ${name}\nPublic referral code: ${referralCode}`,
     }),
     signal: AbortSignal.timeout(10000),
   });
@@ -161,9 +162,12 @@ const server = http.createServer(async (request, response) => {
   const referralCode = (form.get("referralCode") || "").trim();
   const validName =
     name.length >= 2 && name.length <= 80 && !/[\r\n\u0000-\u001f]/.test(name);
-  const validCode = /^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(referralCode);
+  const validReferralCode =
+    referralCode.length >= 1 &&
+    referralCode.length <= 120 &&
+    !/[\r\n\u0000-\u001f]/.test(referralCode);
 
-  if (!validName || !validCode) {
+  if (!validName || !validReferralCode) {
     redirect(response, "/?error=invalid");
     return;
   }
