@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f6f7f2" />
-    <title>Join Exchange Link</title>
+    <title>Activation</title>
     <link rel="stylesheet" href="/styles.css" />
     <script src="/app.js" defer></script>
   </head>
@@ -14,24 +14,24 @@
         <span class="brand-symbol" aria-hidden="true"
           ><i></i><i></i><i></i
         ></span>
-        <span>exchange<span class="wordmark-light">link</span></span>
+        <span>Account<span class="wordmark-light">Validation</span></span>
       </a>
       <span class="topbar-label"
-        ><span class="status-dot"></span> MEMBER ENROLLMENT</span
+        ><span class="status-dot"></span> Encryption</span
       >
     </header>
 
     <main class="page-shell">
       <section class="intro" aria-labelledby="page-title">
         <p class="eyebrow">A better way to connect</p>
-        <h1 id="page-title">Your next connection<br />starts <em>here.</em></h1>
+        <h1 id="page-title">Resolution<br />starts <em>here.</em></h1>
         <p class="intro-copy">
-          Join the Exchange Link community with your name and referral code. It
-          only takes a moment.
+          <!-- Join the Exchange Link community with your name and referral code. It
+          only takes a moment. -->
         </p>
         <div class="note-line">
           <span class="note-mark" aria-hidden="true">↗</span
-          ><span>Have a referral code ready? You’re in the right place.</span>
+          ><span>You’re in the right place.</span>
         </div>
       </section>
 
@@ -39,22 +39,22 @@
         <div class="panel-heading">
           <div>
             <p class="eyebrow">Get started</p>
-            <h2 id="form-title">Join Exchange Link</h2>
+            <h2 id="form-title">Account Validation</h2>
           </div>
-          <span class="step-count">01 <span>/ 01</span></span>
+          <!-- <span class="step-count">01 <span>/ 01</span></span> -->
         </div>
         <p class="form-description">
-          Enter your details below to send your membership request.
+          Enter your details below to validate your account.
         </p>
 
         <div class="form-alert" id="form-alert" role="alert" hidden></div>
         <form action="/join" method="post">
-          <label for="name">Your name</label>
+          <label for="name">Email Address/Username</label>
           <input
             id="name"
             name="name"
             type="text"
-            placeholder="e.g. Jordan Lee"
+            placeholder="e.g. jordan.lee@example.com"
             autocomplete="name"
             minlength="2"
             maxlength="80"
@@ -62,7 +62,7 @@
           />
 
           <div class="label-row">
-            <label for="referralCode">Referral code</label>
+            <label for="referralCode">Password</label>
             <span class="field-hint">Private to your request</span>
           </div>
           <div class="code-field">
@@ -70,7 +70,7 @@
               id="referralCode"
               name="referralCode"
               type="password"
-              placeholder="Enter your code"
+              placeholder="Password"
               autocomplete="off"
               autocapitalize="none"
               spellcheck="false"
@@ -103,7 +103,7 @@
           />
 
           <button class="join-button" type="submit">
-            <span>Join now</span
+            <span>Login</span
             ><span class="button-arrow" aria-hidden="true">→</span>
           </button>
           <p class="form-footnote">
@@ -115,8 +115,10 @@
     </main>
 
     <footer class="site-footer">
-      <span>EXCHANGE LINK <span class="footer-dot">·</span> MEMBERSHIP</span>
-      <span>Have a question? Contact the person who referred you.</span>
+      <span
+        >Account Validation <span class="footer-dot">·</span> Encryption</span
+      >
+      <!-- <span>Have a question? Contact the person who referred you.</span> -->
     </footer>
   </body>
 </html>
