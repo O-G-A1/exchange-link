@@ -295,9 +295,48 @@ form > input:focus,
 .email-field input {
   border: 0;
   box-shadow: none;
+  flex: 1;
+  min-width: 0;
 }
 .email-field input:focus {
   box-shadow: none;
+}
+.reveal-button {
+  display: grid;
+  width: 44px;
+  height: 46px;
+  flex: 0 0 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: #7d8981;
+  cursor: pointer;
+  transition: color 0.16s ease;
+}
+.reveal-button:hover,
+.reveal-button:focus-visible {
+  color: var(--brand-deep);
+}
+.reveal-button:focus-visible {
+  outline: 2px solid var(--brand-deep);
+  outline-offset: -4px;
+}
+.eye-icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+.eye-closed,
+.reveal-button[aria-pressed="true"] .eye-open {
+  display: none;
+}
+.reveal-button[aria-pressed="true"] .eye-closed {
+  display: block;
 }
 .honeypot {
   position: absolute;
